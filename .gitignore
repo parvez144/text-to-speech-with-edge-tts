@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+.env
+
+# Output audio files
+output.mp3
+*.mp3
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs
+.vscode/
+.idea/
